@@ -1,3 +1,5 @@
+
+
 # GLAD
 A Baseline Implementation to Employ Diffusion Feature for Vision-Language Tracking
 
@@ -14,12 +16,12 @@ A Baseline Implementation to Employ Diffusion Feature for Vision-Language Tracki
 This is an official pytorch implementation of the paper **GLAD: Generative Language-Assisted Visual Tracking for Low-Semantic Templates**.
 
 
-### 🔥 Updates
+### 🔥 Updates
 
 *   \[2/2026\] **GLAD's** code is available!
 *   \[1/2026\] **GLAD**  is accepted by IJCV(CCF-A)
 
-### 📣 Overview
+### 📣 Overview
 #### Our motivation & Core modeling approach
 
 Traditional vision-language trackers extract text features and send them directly into fusion stage, connections between text and visual representations are not sufficiently considered for this task. 
@@ -40,7 +42,7 @@ Based on this paradigm, we propose a new vision-language tracking method GLAD, w
 
 
 
-### 🔨 Installation
+### 🔨 Installation
 ```
 conda create -n glad python=3.8
 conda activate glad
@@ -121,7 +123,7 @@ python tracking/train.py --script GLAD --config baseline_large --save_dir $save_
 ```
 
 #### Test and evaluate on benchmarks
-First, you need to set the paths for the various evaluation benchmarks in [./lib/test/evaluation/local.py](./lib/test/evaluation/local.py), and prepare the model weights for evaluation. 
+First, you need to set the paths for the various evaluation benchmarks in [./lib/test/evaluation/local.py](./lib/test/evaluation/local.py), and prepare the model weights for evaluation. In the commands below, `$checkpoint_dir` should be the model filename inside `save_dir/models`, for example `GLAD_B256.pth.tar`.
 Then, run the following command to perform evaluation on different benchmarks (taking GLAD_base as an example).
 - LaSOT
 ```
@@ -148,7 +150,7 @@ python tracking/analysis_results.py --dataset_name otb99 --tracker_param baselin
 ```
 
 ### 📊 Model Zoo
-The trained models, and the raw tracking results are provided in the [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20GLAD-Results&ckpts-red)](https://huggingface.co/Confetti/GLAD).
+The trained models, and the raw tracking results, and the raw tracking results are provided in the [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20GLAD-Results&ckpts-red)](https://huggingface.co/Confetti/GLAD).
 
 
 ### ❤️Acknowledgement
